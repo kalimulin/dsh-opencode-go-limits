@@ -16,7 +16,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "assets",
+    "demo.gif",
     "README.md"
   ],
   "dsh": {

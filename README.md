@@ -26,9 +26,9 @@
 
 ## Демонстрация
 
-![Плашка Go в строке показателей под полем ввода](assets/demo.gif)
+![Плашка Go в строке показателей и открытая панель лимитов](demo.gif)
 
-Реальный кадр интерфейса: плашка `Go` с тремя лимитами в строке показателей под полем ввода (5 ч — 5 %, нед. — 5 %, мес. — 4 % на момент снимка). Анимация приближает плашку и подсвечивает её; по клику на плашку открывается панель с точными процентами и временем сброса.
+Запись реального интерфейса: плашка `Go` с тремя лимитами в строке показателей под полем ввода и открытая по клику панель с точными процентами и временем сброса (5 ч — 5 %, нед. — 5 %, мес. — 4 % на момент записи).
 
 ## Откуда данные
 
@@ -88,9 +88,9 @@ When a refresh fails, the last good readings stay visible and the panel marks th
 
 #### Demo
 
-![The Go chip in the readings row below the message input](assets/demo.gif)
+![The Go chip in the readings row with the limits panel open](demo.gif)
 
-Real interface frame: the `Go` chip with the three meters in the readings row under the message input (5 h — 5%, week — 5%, month — 4% at capture time). The animation zooms in and highlights the chip; clicking the chip opens the panel with exact percentages and reset times.
+Recording of the real interface: the `Go` chip with the three meters in the readings row under the message input, and the panel it opens on click with exact percentages and reset times (5 h — 5%, week — 5%, month — 4% at capture time).
 
 #### Where the data comes from
 
