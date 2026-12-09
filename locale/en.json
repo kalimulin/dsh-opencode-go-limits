@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenCode Go limits",
+    "description": "Shows how much of one OpenCode Go subscription allowance is used. A compact Go chip in the readings row below the message input lists the 5-hour, weekly and monthly meters; clicking it opens the exact percentages, a limit-reached warning and each reset time in local time. The chip refreshes once a minute from the OpenCode usage endpoint through the same credential reference the opencode-go model route uses (OPENCODE_GO_API_KEY), so no key reaches the browser, and the agent gains an opencode_go_limits tool that reports the same meters. A failed refresh keeps the last readings with a not-refreshed note. The chip appears with the session composer, not on the blank new-session home, and turning the plugin off removes the chip, the tool and the request."
+  }
+}

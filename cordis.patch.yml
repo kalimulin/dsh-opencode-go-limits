@@ -1,0 +1,3 @@
+- insert:
+    - id: opencode-go-limits
+      name: '@local/opencode-go-limits'
