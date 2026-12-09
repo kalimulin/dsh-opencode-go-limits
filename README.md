@@ -24,6 +24,12 @@
 
 Если обновление не удалось, последние удачные показания остаются на экране, а панель помечает их как `не обновлено` вместо того, чтобы заменять ошибкой.
 
+## Демонстрация
+
+![Плашка Go в строке показателей под полем ввода](assets/demo.gif)
+
+Реальный кадр интерфейса: плашка `Go` с тремя лимитами в строке показателей под полем ввода (5 ч — 5 %, нед. — 5 %, мес. — 4 % на момент снимка). Анимация приближает плашку и подсвечивает её; по клику на плашку открывается панель с точными процентами и временем сброса.
+
 ## Откуда данные
 
 Host-часть вызывает `https://opencode.ai/inference/go/v1/usage` со ссылкой на credential `OPENCODE_GO_API_KEY` — той же, что использует маршрут модели `opencode-go` в этом профиле (`apiKeyEnv` в конфигурации провайдера моделей). Ключ резолвится на каждый запрос через хранилище credential-ов DSH (с откатом на переменные окружения процесса) и никогда не попадает на страницу: браузер читает один same-origin JSON-ресурс `GET /opencode-go-limits/usage`, который отдаёт этот плагин.
@@ -79,6 +85,12 @@ Tested with DeepSeek Harness `0.2.2-rc.5`.
 The chip renders with the session composer. On the blank new-session home, this readings row is not rendered by the host, so the chip appears once a session has a composer row.
 
 When a refresh fails, the last good readings stay visible and the panel marks them `not refreshed` / `не обновлено` instead of replacing them with an error.
+
+#### Demo
+
+![The Go chip in the readings row below the message input](assets/demo.gif)
+
+Real interface frame: the `Go` chip with the three meters in the readings row under the message input (5 h — 5%, week — 5%, month — 4% at capture time). The animation zooms in and highlights the chip; clicking the chip opens the panel with exact percentages and reset times.
 
 #### Where the data comes from
 
