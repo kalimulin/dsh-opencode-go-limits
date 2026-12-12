@@ -196,6 +196,18 @@ function describeUsage(value) {
   return [`OpenCode Go usage as of ${value.fetchedAt}:`, ...lines].join('\n')
 }
 
+/**
+ * Services this plugin needs before it may register anything.
+ *
+ * `webServer` and `tools` are provided by sibling rows that finish activating
+ * asynchronously. Without this declaration `apply` can run while either
+ * provider is still inactive: `ctx.get` then answers `undefined`, the usage
+ * route and the agent tool are never registered, and the chip reads the SPA
+ * index instead of JSON — "limits unavailable" on every cold start. Declaring
+ * the dependencies makes the fiber wait until both services are active.
+ */
+export const inject = ['webServer', 'tools']
+
 /** Host entry point. */
 export function apply(ctx) {
   const webServer = service(ctx, 'webServer')
